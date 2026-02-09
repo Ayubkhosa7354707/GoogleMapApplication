@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "819098496538",
+    "project_id": "weighty-purpose-485912-f6",
+    "storage_bucket": "weighty-purpose-485912-f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:819098496538:android:ab3ca4f602d922c4142ba3",
+        "android_client_info": {
+          "package_name": "com.ayub.khosa.mygooglemapapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBo01CZacIfqmRtjlfzZa-rt8g2EVVWBFk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
